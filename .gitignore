@@ -1,0 +1,13 @@
+# Secrets: never upload these to GitHub
+.env
+.env.*
+
+# Python environment
+.venv/
+__pycache__/
+
+# macOS system files
+.DS_Store
+
+# Raw data stays local (it is public data, but we keep the repo light)
+data/raw/
