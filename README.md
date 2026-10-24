@@ -4,6 +4,8 @@ An analytical dashboard for monitoring credit risk in UK small and medium-sized 
 
 ## Dashboard preview
 
+![Executive Summary](docs/executive_summary.png)
+
 The full report (three pages: Executive Summary, Risk & Performance, Early Warning System) is available as a PDF: [UK SME Credit Risk Dashboard (PDF)](docs/UK_SME_Credit_Risk_Dashboard.pdf).
 
 The interactive version is a Power BI report (`powerbi/UK_SME_Credit_Risk_Dashboard.pbix`), which requires Power BI Desktop to open.
