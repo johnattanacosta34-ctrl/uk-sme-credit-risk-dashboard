@@ -2,6 +2,12 @@
 
 An analytical dashboard for monitoring credit risk in UK small and medium-sized enterprise (SME) lending. It uses official Bank of England data to measure portfolio exposure, lending flows, amortisation behaviour and sector-level early warning signals.
 
+## Dashboard preview
+
+The full report (three pages: Executive Summary, Risk & Performance, Early Warning System) is available as a PDF: [UK SME Credit Risk Dashboard (PDF)](docs/UK_SME_Credit_Risk_Dashboard.pdf).
+
+The interactive version is a Power BI report (`powerbi/UK_SME_Credit_Risk_Dashboard.pbix`), which requires Power BI Desktop to open.
+
 ## Data source
 
 Monthly series from the Bank of England Statistical Interactive Database (January 2021 to August 2026), covering gross lending, repayments, net lending, overdrafts and loan balances for 13 parent sectors and 3 subsectors. All figures are in GBP millions, not seasonally adjusted. No customer-level data is used.
