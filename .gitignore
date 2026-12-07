@@ -12,3 +12,4 @@ __pycache__/
 # Raw data stays local (it is public data, but we keep the repo light)
 data/raw/
 dashboard/data/
+!.env.example
